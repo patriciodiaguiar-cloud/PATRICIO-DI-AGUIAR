@@ -40,8 +40,8 @@ Meu foco é conectar a prática da administração pública à modernização te
 
 ### 📫 Contato
 
-- **LinkedIn:** [linkedin.com/in/seu-perfil](www.linkedin.com/in/patricio-di-aguiar)
-- **E-mail:** [seu-email@exemplo.com](mailto:patricio.di.aguiar@gmail.com)
+- **LinkedIn:** [www.linkedin.com/in/patricio-di-aguiar]
+- **E-mail:** [mailto:patricio.di.aguiar@gmail.com]
 
 ---
 *“Conectando a gestão pública à inovação e eficiência da Tecnologia da Informação.”*
